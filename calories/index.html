@@ -7,7 +7,7 @@
 <meta name="description" content="Дневник питания: калории, БЖУ, вода, вес и объёмы, связь со «Здоровьем» и Apple Watch. Без регистрации. / A food diary: calories, macros, water, weight and measurements, with Health and Apple Watch. No sign-up.">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="landing">
 <main>
 <nav>
   <a href="../" class="home">←</a>
@@ -22,17 +22,18 @@
       <h1>Огонёк: Счетчик калорий</h1>
       <p class="date">Дневник питания для iPhone и Apple Watch</p>
     </div>
+    <p class="intro">Записывайте, что съели, и следите за калориями, белками, жирами и углеводами, водой, весом и объёмами. Без регистрации: дневник хранится на вашем устройстве.</p>
+    <div class="stores">
+    <a class="store" href="https://apps.apple.com/app/id715165055"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Загрузите в</small>App Store</span></a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=marfin.dmitriy.caloriecounter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Доступно в</small>Google Play</span></a>
+    </div>
   </header>
 
-  <p class="lead">Записывайте, что съели, и следите за калориями, белками, жирами и углеводами, водой, весом
-  и объёмами. Без регистрации: дневник хранится на вашем устройстве.</p>
-
   <div class="shots">
-    <figure><img src="img/main-ru.jpg" width="600" height="1304" loading="lazy" alt="День в дневнике"><figcaption>День в дневнике</figcaption></figure>
-    <figure><img src="img/meals-ru.jpg" width="600" height="1304" loading="lazy" alt="Приёмы пищи с БЖУ"><figcaption>Приёмы пищи с БЖУ</figcaption></figure>
-    <figure><img src="img/eating-ru.jpg" width="600" height="1304" loading="lazy" alt="Продукты в приёме пищи"><figcaption>Продукты в приёме пищи</figcaption></figure>
+    <figure><img src="img/main-ru.jpg" width="600" height="1304" loading="lazy" alt="Дневник за день"><figcaption>Дневник за день</figcaption></figure>
+    <figure><img src="img/meals-ru.jpg" width="600" height="1304" loading="lazy" alt="Приёмы пищи"><figcaption>Приёмы пищи</figcaption></figure>
+    <figure><img src="img/eating-ru.jpg" width="600" height="1304" loading="lazy" alt="Обед"><figcaption>Обед</figcaption></figure>
     <figure><img src="img/chart-ru.jpg" width="600" height="1304" loading="lazy" alt="График веса"><figcaption>График веса</figcaption></figure>
-    <figure class="watch"><img src="img/watch-ru.jpg" width="416" height="496" loading="lazy" alt="Apple Watch"><figcaption>Apple Watch</figcaption></figure>
   </div>
 
   <h2>Что умеет</h2>
@@ -44,6 +45,15 @@
     <li><strong>Напоминания</strong>Уведомление о следующем приёме пищи через выбранный интервал.</li>
     <li><strong>«Здоровье», виджет, Siri</strong>Сохранение веса, талии, калорий и воды в «Здоровье», виджет с калориями за день, команды «Добавить воду» и «Создать приём пищи».</li>
   </ul>
+
+
+  <div class="split">
+    <div>
+      <h2>Apple Watch</h2>
+      <p>На часах видно калории и воду за сегодня, а с Pro — шаги. Воду можно добавить кнопками «+50» и «+500» или поправить вручную, а если включено напоминание, часы показывают, сколько осталось до следующего приёма пищи.</p>
+    </div>
+    <img class="watch" src="img/watch-ru.jpg" width="416" height="496" loading="lazy" alt="Apple Watch">
+  </div>
 
   <h2>Как вести дневник</h2>
   <ol>
@@ -65,14 +75,33 @@
   и удаление всех данных.</p>
 
   <h2>Бесплатно и Pro</h2>
-  <p>Бесплатно: весь дневник питания, вода, вес, объёмы, заметки, графики, отчёт, тенденции, напоминания,
-  сохранение в «Здоровье», виджет, резервные копии и экспорт в JSON. Pro открывает шаги из «Здоровья»
-  (на главном экране и с отдельными графиками), шаги на Apple Watch, импорт из JSON и файла базы и обмен по Wi-Fi.
-  Pro — разовая покупка, без подписки. Если раньше вы покупали «отключение рекламы», Pro откроется сам.</p>
+  <div class="plans">
+    <div class="plan">
+      <h3>Бесплатно</h3>
+      <ul>
+        <li>Дневник питания с БЖУ</li>
+        <li>Вода, вес, объёмы и заметки</li>
+        <li>Графики, отчёт и тенденции</li>
+        <li>Напоминания и виджет</li>
+        <li>Сохранение в «Здоровье»</li>
+        <li>Резервные копии и экспорт в JSON</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <h3>Pro</h3>
+      <ul>
+        <li>Шаги из «Здоровья» и их графики</li>
+        <li>Шаги на Apple Watch</li>
+        <li>Импорт из JSON и файла базы</li>
+        <li>Обмен по Wi-Fi</li>
+      </ul>
+      <p>Разовая покупка, без подписки. Если раньше вы покупали «отключение рекламы», Pro откроется сам.</p>
+    </div>
+  </div>
 
   <div class="stores">
-    <a class="store" href="https://apps.apple.com/app/id715165055"><small>Загрузите в</small>App Store</a>
-    <a class="store" href="https://play.google.com/store/apps/details?id=marfin.dmitriy.caloriecounter"><small>Доступно в</small>Google Play</a>
+    <a class="store" href="https://apps.apple.com/app/id715165055"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Загрузите в</small>App Store</span></a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=marfin.dmitriy.caloriecounter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Доступно в</small>Google Play</span></a>
   </div>
 
   <p class="links"><a href="support/#ru">Поддержка</a> · <a href="privacy/#ru">Конфиденциальность</a></p>
@@ -85,15 +114,16 @@
       <h1>Spark: Calorie Counter</h1>
       <p class="date">A food diary for iPhone and Apple Watch</p>
     </div>
+    <p class="intro">Log what you eat and keep track of calories, protein, fat and carbs, water, weight and measurements. No sign-up: your diary is stored on your device.</p>
+    <div class="stores">
+    <a class="store" href="https://apps.apple.com/app/id715165055"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=marfin.dmitriy.caloriecounter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Get it on</small>Google Play</span></a>
+    </div>
   </header>
-
-  <p class="lead">Log what you eat and keep track of calories, protein, fat and carbs, water, weight and measurements.
-  No sign-up: your diary is stored on your device.</p>
 
   <div class="shots">
     <figure><img src="img/main-en.jpg" width="600" height="1304" loading="lazy" alt="A day in the diary"><figcaption>A day in the diary</figcaption></figure>
     <figure><img src="img/chart-en.jpg" width="600" height="1304" loading="lazy" alt="Weight chart"><figcaption>Weight chart</figcaption></figure>
-    <figure class="watch"><img src="img/watch-en.jpg" width="416" height="496" loading="lazy" alt="Apple Watch"><figcaption>Apple Watch</figcaption></figure>
   </div>
 
   <h2>What it does</h2>
@@ -105,6 +135,15 @@
     <li><strong>Reminders</strong>A notification about your next meal after the interval you choose.</li>
     <li><strong>Health, widget, Siri</strong>Save weight, waist, calories and water to Health, a widget with today's calories, and Shortcuts actions to add water or create a meal.</li>
   </ul>
+
+
+  <div class="split">
+    <div>
+      <h2>Apple Watch</h2>
+      <p>The watch shows today's calories and water, and with Pro your steps. Add water with the +50 and +500 buttons or edit the total, and if meal reminders are on, the watch counts down to your next meal.</p>
+    </div>
+    <img class="watch" src="img/watch-en.jpg" width="416" height="496" loading="lazy" alt="Apple Watch">
+  </div>
 
   <h2>Keeping your diary</h2>
   <ol>
@@ -125,14 +164,33 @@
   backups and restore, export to JSON, import, Share over Wi-Fi between two phones, and deleting all data.</p>
 
   <h2>Free and Pro</h2>
-  <p>Free: the whole food diary, water, weight, measurements, notes, charts, report, trends, reminders, saving to Health,
-  the widget, backups and export to JSON. Pro unlocks steps from Health (on the main screen and with their own charts),
-  steps on Apple Watch, import from JSON or a database file, and Share over Wi-Fi. Pro is a one-time purchase,
-  not a subscription. If you bought "remove ads" earlier, Pro unlocks on its own.</p>
+  <div class="plans">
+    <div class="plan">
+      <h3>Free</h3>
+      <ul>
+        <li>Food diary with macros</li>
+        <li>Water, weight, measurements and notes</li>
+        <li>Charts, report and trends</li>
+        <li>Reminders and the widget</li>
+        <li>Saving to Health</li>
+        <li>Backups and export to JSON</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <h3>Pro</h3>
+      <ul>
+        <li>Steps from Health, with charts</li>
+        <li>Steps on Apple Watch</li>
+        <li>Import from JSON or a database file</li>
+        <li>Share over Wi-Fi</li>
+      </ul>
+      <p>A one-time purchase, not a subscription. If you bought "remove ads" earlier, Pro unlocks on its own.</p>
+    </div>
+  </div>
 
   <div class="stores">
-    <a class="store" href="https://apps.apple.com/app/id715165055"><small>Download on the</small>App Store</a>
-    <a class="store" href="https://play.google.com/store/apps/details?id=marfin.dmitriy.caloriecounter"><small>Get it on</small>Google Play</a>
+    <a class="store" href="https://apps.apple.com/app/id715165055"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=marfin.dmitriy.caloriecounter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Get it on</small>Google Play</span></a>
   </div>
 
   <p class="links"><a href="support/#en">Support</a> · <a href="privacy/#en">Privacy Policy</a></p>
